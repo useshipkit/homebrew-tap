@@ -1,9 +1,9 @@
 class Shipkit < Formula
-  desc "Open-source iOS & Android SDK Quality Gate (API Diff, Size Diff, Privacy Manifest, SemVer, Audit, MCP)"
+  desc "Open-source iOS & Android SDK and App Quality Gate (API Diff, Size, LinkMap, Assets.car, Privacy, MCP)"
   homepage "https://useshipkit.com"
-  url "https://github.com/useshipkit/homebrew-tap/releases/download/v1.0.0/shipkit-1.0.0-macos-universal.tar.gz"
-  version "1.0.0"
-  sha256 "38f28100b6dbd23135fdc360f6d4efcb55c9f28755d2a2cef2db90e3770c6672"
+  url "https://github.com/useshipkit/homebrew-tap/releases/download/v1.2.0/shipkit-1.2.0-macos-universal.tar.gz"
+  version "1.2.0"
+  sha256 "9ad013371a9adda1dcc448a45f1d972c0bf218937b8b26c315bc88f0b1e106c7"
   license "MIT"
 
   depends_on :macos
